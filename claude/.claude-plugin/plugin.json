@@ -1,13 +1,13 @@
 {
   "name": "fledly",
-  "description": "iOS App Store market data for your AI agent: young apps that already earn, proven app ideas, top charts, App Store keyword research and daily rank tracking, through Fledly's hosted MCP server with OAuth sign-in.",
-  "version": "0.4.0",
+  "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
+  "version": "0.6.0",
   "author": {
     "name": "Fledly",
     "email": "hello@fledly.app",
     "url": "https://fledly.app"
   },
-  "homepage": "https://fledly.app/docs/mcp/",
+  "homepage": "https://fledly.app/claude/",
   "repository": "https://github.com/synthentica/fledly",
   "license": "MIT",
   "keywords": [
@@ -18,7 +18,10 @@
     "keyword-research",
     "rank-tracking",
     "app-ideas",
-    "mcp"
+    "mcp",
+    "competitor-analysis",
+    "app-reviews",
+    "revenue-estimates"
   ],
   "privacyPolicyUrl": "https://fledly.app/privacy"
 }

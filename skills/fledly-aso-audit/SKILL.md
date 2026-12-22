@@ -39,9 +39,13 @@ Checks
 
 Keep the fix list to the tips Fledly returned plus check_metadata findings. Quote the exact ready-to-paste text from the tip's `fields`; do not rewrite it into something longer than its limit.
 
+## Optional visual check
+
+For screenshot feedback, inspect only images the user shares in a client with vision. A listing change event does not reveal what the image shows. Pair one visible claim with a relevant local search from `search_app_store`. Suggest one frame to change and one way to measure it. If images are unavailable, ask for the first three frames or offer a text-only outline. Never claim to have seen missing assets.
+
 ## Rules
 
 - Revenue, download and popularity figures are Fledly estimates from public signals. Label them as estimates.
-- Do not invent search volumes or ranks. If Fledly has no data for a search, say it was queued and will be there tomorrow.
+- Do not invent search volumes or ranks. Only say a search is pending when the tool confirms it was queued.
 - After the user makes a change, offer `mark_tip_done` with the tip id so Fledly can check on day 7 whether the change helped.
 - If the free plan cut a list short, say how many items were shown and that the full list is on paid plans at https://fledly.app/pricing. Nothing more salesy than that.

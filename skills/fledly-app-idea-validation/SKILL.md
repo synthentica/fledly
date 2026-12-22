@@ -9,7 +9,7 @@ Checks an idea against what already earns on the App Store and gives an honest v
 
 ## Steps
 
-1. **Profile.** Call `get_my_apps` for what the user builds, for whom and in which stores. If there is no profile, ask one question at a time and save the answers with `save_my_profile`, in the user's words.
+1. **Profile.** Use the store and constraints in the request. For a general comparison start with three ideas and check the best fit in the same store. Label cross-store examples. Only save profile details on explicit request.
 2. **Does Fledly already score it?** Call `list_app_ideas` with `source: "proven"` and a `query` of the idea's key words (and `genre` if clear). If there is a match, call `get_app_idea` with its `idea_id`: the score breakdown, the apps that prove it, their prices and top complaints.
 3. **Who earns in the niche.** Call `find_young_earners` with `query` and/or `genre`, `max_age_months` (12-24) and the user's main `country`. Young apps that earn show the niche is open to newcomers. Look at `revenue_month_usd_estimate`, `ratings_per_month`, `business_model`, `prices` and `top_complaints`.
 4. **Check the big players.** For the two or three apps that matter, `get_app` gives ratings, release date, update cadence and chart ranks.

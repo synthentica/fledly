@@ -9,11 +9,11 @@ Every week Fledly asks ChatGPT and Claude, with web search on, a few questions t
 
 ## Steps
 
-1. **Which app.** `get_my_apps`, then `get_ai_visibility` with `app`.
+1. **Which app.** `get_my_apps`, then `get_ai_visibility` with `app`. For an action plan add `action_plan: true`. Review matching baseline engines and up to four follow-up weeks. A null count is unknown. Keep active tests isolated.
    - `locked: true`: say it is on Pro (1 app, 5 questions, ChatGPT and Claude) and Studio (3 apps, 15 questions, ChatGPT and Claude), once, with https://fledly.app/pricing.
    - `enabled: false`: tell the user to turn it on in My apps, AI visibility; the first answers arrive within the hour.
 2. **Who they recommend instead.** Start with `recommended_instead`: every app the assistants named, its share of answers and average position, the user's rank among them (`your_rank`), apps new since last week (`vs_last_week: "new"`) and `dropped_since_last_week`. Then `score.rate` (share of unbranded questions where the app was mentioned) and `score.by_engine`.
-3. **Read the answers.** For each question in `questions`, look at which apps were named instead and which `sources` the assistants cited. Sources that recommend competitors but not the user's app are the places to get onto (review sites, "best apps" lists, Reddit threads, comparison posts).
+3. **Read the answers.** For each question in `questions`, look at which apps were named instead and which `sources` the assistants cited. Treat links as leads. Without checking the page, do not claim it mentions any specific app. Separate mentions from recommendations.
 4. **Look at the trend.** `trend` has the weekly mention rate per engine. One week can swing; three weeks is a direction.
 5. **Plan.** Combine with `get_competitor_report` (what the named competitors do differently) and the user's own site and App Store listing.
 

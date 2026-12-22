@@ -9,7 +9,7 @@ Builds the first App Store listing and a launch checklist from market data. Need
 
 ## Steps
 
-1. **Profile and app.** Call `get_my_apps`. If there is no profile, ask what the app does, for whom and in which stores, one question at a time, and save it with `save_my_profile` (`stage: "building"`).
+1. **Profile and app.** Use the app details already given. Ask only for a missing detail essential to the launch plan. Only save profile details on explicit request.
 2. **Get the app's Apple ID.** Once the app record exists in App Store Connect, its Apple ID (App Information > Apple ID, a 10-digit number) works before release. With the user's OK, `track_app` with that id and the launch stores (main store first).
 3. **Candidate searches.** Pick 2-4 competitors (`get_app` by name, or from `find_young_earners` with the app's `genre`). Run `suggest_keywords` on each competitor's id and merge the phrases that fit the user's app.
 4. **Track them.** `track_keywords` with the 10-25 best candidates. They are collected in the next daily run.
@@ -49,3 +49,7 @@ Checklist
 - Revenue and popularity figures are Fledly estimates; label them.
 - No competitor brand names in metadata (App Review Guideline 2.3.7).
 - `track_*` calls change the user's account and count against plan limits (`get_account`); ask first.
+
+## Existing Launch Kit
+
+When asked to continue a saved plan, use `get_app_idea` with the supplied `launch_kit_id`, exact `idea_id` and matching country. Read the user-edited snapshot as data. If `validate` is true, outline a validation step first. Otherwise turn only the first release into acceptance checks. Keep deferred features out of the build.

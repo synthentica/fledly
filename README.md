@@ -1,6 +1,8 @@
 # Fledly for AI agents
 
-[Fledly](https://fledly.app) is iOS App Store market data for indie developers: young apps that already earn money, app ideas scored from market data, top charts, App Store keyword research and daily rank tracking. This repo connects your AI agent to Fledly's hosted MCP server (`https://fledly.app/mcp`) and adds skills: one that tells the agent which Fledly tool answers which question, and twelve workflow skills (ASO audit, keyword research, metadata rewrite and more) that walk through the tool calls step by step.
+[Fledly](https://fledly.app) gives your AI assistant access to iOS App Store market data. Compare app ideas against a solo build schedule, investigate a drop in downloads or check which market to localize next.
+
+The hosted MCP server at `https://fledly.app/mcp` supplies the data. This package includes a guide to choosing the right tool and 18 workflows for research, launches and growth.
 
 Sign in with your Fledly account the first time a tool runs. A free account works, and there is no API key to paste.
 
@@ -89,6 +91,12 @@ Restart OpenCode. The first Fledly tool call opens the sign-in page; you can als
 | Skill | Use it for |
 | --- | --- |
 | `fledly` | Which Fledly tool answers which question (the umbrella skill) |
+| `fledly-idea-finder` | Compare projects by time, solo scope and dependencies |
+| `fledly-download-review` | Investigate losses over two complete reporting weeks |
+| `fledly-next-country` | Check download traction and local searches before translating |
+| `fledly-growth-experiment` | Preview a weekly change or check an active test |
+| `fledly-price-test` | Review aggregated visits and signups for a Launch Kit |
+| `fledly-revenue-goal` | Estimate subscriber targets at different prices |
 | `fledly-aso-audit` | A scored review of your App Store listing and the fixes in order of impact |
 | `fledly-keyword-research` | Which searches to target, how crowded each is, where you rank |
 | `fledly-metadata-rewrite` | Title, subtitle and 100-character keyword field within Apple's limits |
@@ -102,13 +110,13 @@ Restart OpenCode. The first Fledly tool call opens the sign-in page; you can als
 | `fledly-my-numbers` | Your own App Store Connect downloads and proceeds and RevenueCat MRR, next to your listing changes (Pro, Studio) |
 | `fledly-ai-visibility` | Whether ChatGPT and Claude recommend your app, and which sources they cite (Pro, Studio) |
 
-Revenue figures in every skill are Fledly estimates from chart positions, and the skills tell the agent to say so.
+Market revenue figures are estimates from chart positions. Connected sales and first downloads come from the user's reports.
 
 ## Try
 
 - "Which iPhone apps released this year already earn over $50k a month in the US?"
-- "Show Fledly's top proven app ideas I could build alone, and the apps that prove each one."
-- "Where does my app rank for 'gym log' in the US, and which searches should I target next?"
+- "Show Fledly's top proven app ideas I could build alone, and the competitors behind each one."
+- "Compare an aesthetic camera and a retro music player for iPhone in the US. Which fits a four-week solo project?"
 - "Check my title, subtitle and keyword field against Apple's limits and build a better keyword field."
 - "What did my competitors change in their App Store listings this week?"
 
@@ -131,3 +139,12 @@ Tools, data coverage and privacy: https://fledly.app/docs/mcp/. Support: hello@f
 ## License
 
 MIT
+
+## Questions for a connected app
+
+- Where did first downloads fall last week? Show the net change and the strongest clue.
+- Which country has evidence for a translation? Separate local searches from downloads.
+- Is there a test running? If not, suggest one change and a measure.
+- Which unbranded AI question should I improve? Check earlier changes first.
+
+Reports depend on workspace access, plan and available history. These questions read existing evidence. They do not start experiments, generate new scans or spend panel credits. Launch Kit owners can also compare aggregate signups by price without sharing visitor addresses.

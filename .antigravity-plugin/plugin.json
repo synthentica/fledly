@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "fledly",
   "displayName": "Fledly",
-  "version": "0.4.1",
-  "description": "iOS App Store market data for indie developers: young apps that earn, proven app ideas, top charts, keyword research, and daily rank tracking.",
+  "version": "0.5.0",
+  "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Which iPhone apps released this year already earn over $50k a month in the US?",
-    "Show Fledly's top proven app ideas I could build alone",
-    "Audit my App Store listing and suggest high-impact keyword fixes"
+    "Compare three US iPhone ideas I can test alone in four weeks.",
+    "Where did my iOS downloads fall last week? Check country totals."
   ],
   "author": {
     "name": "Fledly",

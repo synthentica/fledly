@@ -1,7 +1,7 @@
 {
   "name": "opencode-fledly",
-  "version": "0.4.0",
-  "description": "Fledly for OpenCode: iOS App Store market data (young apps that earn, proven app ideas, top charts, App Store keyword research and rank tracking) as a remote MCP server plus a usage skill.",
+  "version": "0.5.0",
+  "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
   "type": "module",
   "license": "MIT",
   "author": {

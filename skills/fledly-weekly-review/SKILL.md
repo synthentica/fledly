@@ -10,10 +10,10 @@ One short weekly check-in that ends in a to-do list. Needs Fledly's MCP server (
 ## Steps
 
 1. **The brief.** Call `get_weekly_brief` (optionally `country` and `max_apps`). It returns the saved profile, tracked searches that moved most in 7 days (top-10 entries and exits first), per app the competitors' listing changes, top-10 newcomers and the top open tip, and young earners and ideas in the user's categories. Sections in `unavailable` had no data or failed; mention them in one line.
-2. **No profile?** If the brief has no profile, ask what the user builds, for whom and in which stores, one question at a time, and save it with `save_my_profile`.
+2. **No profile?** Summarize available data immediately. Mention any missing coverage. Only save profile details on explicit request.
 3. **Dig where it moved.** For a search that dropped out of the top 10, `get_my_apps` with `app_id` and `include_history: true` shows the daily positions; `get_competitor_report` shows who took the spot and whether they changed their listing that week.
 4. **Last week's work.** `get_app_tips` per app lists open tips and, in `done`, tips the user marked earlier with whether ranks moved (average position 7 days before vs 3-14 days after).
-5. **Pick and close.** Ask the user which one or two tips they will do this week. When they say a change is shipped, call `mark_tip_done` with `app_id`, `tip_id` and `country`.
+5. **Pick and close.** Ask the user which one or two tips they will do this week. Only if they ask to record a shipped change, call `mark_tip_done` with `app_id`, `tip_id` and `country`.
 
 ## Output
 
