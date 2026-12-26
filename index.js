@@ -22,17 +22,14 @@ async function v1_plugin() {
       if (!Object.values(input.mcp).some(isFledly) && !input.mcp[NAME]) {
         input.mcp[NAME] = { type: "remote", url: MCP_URL, enabled: true };
       }
-      input.skills.paths.push(SKILLS_DIR);
+      if (!input.skills.paths.includes(SKILLS_DIR)) input.skills.paths.push(SKILLS_DIR);
     },
   };
 }
 
-async function v2_setup(ctx) {
-  await ctx.mcp.transform((draft) => {
-    if (draft.get(NAME) || draft.list().some(([, mcp]) => isFledly(mcp))) return;
-    draft.set(NAME, { type: "remote", url: MCP_URL });
-  });
-
+// Keep only bundled text for this module's lifetime. Never cache client configuration.
+let catalog;
+async function readSkills() {
   // Every folder under skills/ is one skill: the umbrella `fledly` skill plus the focused workflow skills.
   const dirs = (await readdir(SKILLS_DIR, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort();
   const skills = [];
@@ -45,9 +42,25 @@ async function v2_setup(ctx) {
     const description = /^description:\s*(.+)$/m.exec(match[1])?.[1].trim();
     skills.push({ id: name, name, description, path, location: path, content: match[2] });
   }
+  // A transient read failure should not hide a skill from subsequent setups.
+  if (!dirs.length || skills.length !== dirs.length) catalog = undefined;
+  return skills;
+}
+
+async function v2_setup(ctx) {
+  await ctx.mcp.transform((draft) => {
+    if (draft.get(NAME) || draft.list().some(([, mcp]) => isFledly(mcp))) return;
+    draft.set(NAME, { type: "remote", url: MCP_URL });
+  });
+
+  catalog ??= readSkills().catch((error) => {
+    catalog = undefined;
+    throw error;
+  });
+  const skills = await catalog;
   // OpenCode renamed Skill.Info.location to path in 2.0.4; send both so one build works on either side.
   await ctx.skill.transform((draft) => {
-    for (const skill of skills) draft.add(skill);
+    for (const skill of skills) draft.add({ ...skill });
   });
 }
 
