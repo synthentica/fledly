@@ -1,6 +1,6 @@
 ---
 name: fledly-my-numbers
-description: Read an iOS developer's own App Store Connect downloads, proceeds and RevenueCat MRR with Fledly's MCP tools and tie them to listing changes and finished ASO tips. Use when the user asks how many downloads or how much revenue their own app made, whether a metadata change or tip moved downloads, how this week compares with last week, or which storefronts bring their downloads.
+description: Review your own App Store Connect downloads and proceeds or RevenueCat MRR with Fledly. Compare weeks, storefronts, listing changes and completed ASO tips.
 ---
 
 # Your numbers with Fledly

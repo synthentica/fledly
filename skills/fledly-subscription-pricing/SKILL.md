@@ -1,6 +1,6 @@
 ---
 name: fledly-subscription-pricing
-description: Subscription and in-app purchase pricing research for an iOS app with Fledly's MCP tools - what competitors and young apps that earn in the niche charge (weekly, monthly, yearly, lifetime), which business model earns, and what reviews say about price. Use when the user asks how much to charge, what subscription price or trial to use, whether to go yearly, monthly or lifetime, or what competitors charge for their app.
+description: Research iOS subscription and in-app purchase prices with Fledly. Compare competitors, trials, weekly, monthly, yearly and lifetime offers and paywall complaints.
 ---
 
 # Subscription pricing with Fledly

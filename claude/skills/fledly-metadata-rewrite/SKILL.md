@@ -1,6 +1,6 @@
 ---
 name: fledly-metadata-rewrite
-description: Rewrite an iOS app's App Store title, subtitle and 100-character keyword field with Fledly's MCP tools so they fit Apple's limits and carry the best searches without wasted words. Use when the user asks to write, rewrite or optimize their App Store name, subtitle or keyword field, asks whether their metadata fits Apple's character and byte limits, or is preparing a version update's listing text.
+description: Write, optimize or check an iOS App Store title, subtitle and keyword field with Fledly. Check character and byte limits, repetition and wasted words.
 ---
 
 # Title, subtitle and keyword field with Fledly

@@ -1,6 +1,6 @@
 ---
 name: fledly-app-idea-validation
-description: Validate an iOS app idea against App Store market data with Fledly's MCP tools - proven ideas, young apps that already earn in the niche, their prices and complaints, search competition, and red flags - ending in a build, consider or skip verdict. Use when the user asks whether an app idea is worth building, what app to build next, whether a niche makes money, or wants evidence before starting a new app.
+description: Validate an iOS app idea with Fledly. Assess niche revenue, prices, complaints, App Store competition and risks for a build, consider or skip verdict.
 ---
 
 # App idea validation with Fledly

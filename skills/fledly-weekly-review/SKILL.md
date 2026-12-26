@@ -1,6 +1,6 @@
 ---
 name: fledly-weekly-review
-description: Weekly App Store check-in with Fledly's MCP tools - which tracked searches moved, what competitors changed, the top open listing tip per app, new young earners and ideas in the user's categories - then the user picks what to do and finished tips are marked done. Use for a Monday or weekly review, when the user asks what happened this week with their apps, how their rankings changed, or what to work on next for ASO.
+description: Run a weekly App Store review with Fledly. Check rank moves, competitor changes, young earners and ideas, choose ASO tips and record completed work on request.
 ---
 
 # Weekly review with Fledly

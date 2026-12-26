@@ -1,6 +1,6 @@
 ---
 name: fledly-localization
-description: App Store localization and cross-localization for an iOS app with Fledly's MCP tools - which languages each storefront indexes, extra 100-character keyword fields from a second localization, and translated titles and subtitles checked against Apple's limits. Use when the user asks which App Store languages to add, how to rank in another country, how to get more keyword space, what cross-localization is, or wants to localize their App Store listing.
+description: Localize an iOS App Store listing with Fledly. Check indexed languages, cross-localization, extra keyword space and translated title and subtitle limits.
 ---
 
 # Localization and cross-localization with Fledly
