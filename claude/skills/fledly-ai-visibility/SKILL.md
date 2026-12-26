@@ -41,4 +41,4 @@ What to do
 - Questions that name the app (`branded`) say little about discovery; they're shown apart from the score.
 - Suggest new questions only if they are real buying decisions; don't fill the plan's limit with variants of one question.
 - Don't promise that a change will make an assistant recommend the app. Point to the sources the assistants actually cited.
-- No fake reviews, paid placements dressed as reviews, or posts that pretend to be users.
+- Use only genuine customer reviews. Disclose sponsorships and the author’s relationship to the app. Never impersonate a customer or present advertising as independent feedback.

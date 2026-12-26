@@ -52,14 +52,7 @@ The Hermes package is `plugin.json`, `mcp.json` and the skills in `skills/`. It 
 - `track_app`, `track_keywords`, `untrack_keyword`, `track_competitor`, `untrack_competitor`, `save_idea`, `save_my_profile`, `mark_keyword` and `mark_tip_done` change tracking, saved ideas, profile details, keyword notes or tip status. Ask before changing account data. `test_idea_with_buyers` runs a simulated panel and consumes one monthly panel credit. Run it only on explicit request.
 - The package sends no telemetry.
 
-Without the plugin, add the server to `~/.hermes/config.yaml` and Hermes signs in with its own OAuth client:
-
-```yaml
-mcp_servers:
-  fledly:
-    url: "https://fledly.app/mcp"
-    auth: oauth
-```
+For a manual connection, run `hermes mcp add fledly --url https://fledly.app/mcp --auth oauth`. Choose either this connection or the plugin to avoid duplicate tools.
 
 ### OpenCode
 

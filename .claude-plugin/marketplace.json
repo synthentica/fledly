@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "plugins": [
     {
       "name": "fledly",
       "source": "./claude",
       "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Fledly",
         "url": "https://fledly.app"

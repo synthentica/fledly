@@ -38,5 +38,5 @@ Proposal
 
 - Revenue figures are Fledly estimates from chart positions; always label them and give the range.
 - Prices are what the store shows in that country now; they differ by storefront and change over time.
-- Do not tell the user what they will earn. Show what others charge and what earns, then let them decide.
+- Show competitor prices and estimated revenue ranges. These figures cannot predict the user’s income. Never promise earnings. Leave the pricing decision to the user.
 - Weekly subscriptions and dark-pattern paywalls draw complaints and App Review attention; mention it when the data shows them.
