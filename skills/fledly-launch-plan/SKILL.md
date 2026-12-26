@@ -1,6 +1,6 @@
 ---
 name: fledly-launch-plan
-description: Pre-launch App Store plan for a new iOS app with Fledly's MCP tools - target searches ranked by how winnable they are, a draft name, subtitle and keyword field within Apple's limits, competitors and their prices, and a launch-week checklist. Use when the user is about to launch or submit a new iOS app, asks how to launch on the App Store, or wants their first listing and keyword plan before release.
+description: Plan an iOS App Store launch or first submission with Fledly. Choose target searches, draft listing metadata, compare competitors and prices, and prepare a launch checklist.
 ---
 
 # Launch plan with Fledly

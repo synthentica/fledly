@@ -1,6 +1,6 @@
 ---
 name: fledly-market-pulse
-description: Quick read of the iOS App Store market with Fledly's MCP tools - today's top grossing, free and paid charts, young apps that started earning recently, fast risers and the categories they are in. Use when the user asks what is trending on the App Store, what is on the top charts, which new apps are taking off, which categories are hot right now, or wants a market overview for one country.
+description: Explore App Store trends in one country with Fledly. Check top grossing, free and paid charts, rising categories and new iOS apps already earning.
 ---
 
 # Market pulse with Fledly

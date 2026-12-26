@@ -1,6 +1,6 @@
 ---
 name: fledly-competitor-watch
-description: Track and compare an iOS app's App Store competitors with Fledly's MCP tools - what they changed in their listings, where they outrank the user, which words they use that the user does not, and who is new in the top 10. Use when the user asks what competitors changed, who their competitors are, why a competitor ranks higher, or wants to set up or review competitor tracking.
+description: Set up or review iOS competitor tracking with Fledly. Compare App Store listing changes, keyword and rank gaps, and new top 10 rivals.
 ---
 
 # Competitor watch with Fledly

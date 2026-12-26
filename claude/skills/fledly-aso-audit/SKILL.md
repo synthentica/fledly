@@ -1,6 +1,6 @@
 ---
 name: fledly-aso-audit
-description: Scored App Store Optimization audit of one iOS app's listing with Fledly's MCP tools, ending in a prioritized fix list with ready-to-paste text. Use when the user asks to audit, review, grade or score their App Store listing, asks why their app does not get found, or wants to know what to fix first in their title, subtitle, keyword field, screenshots or ratings.
+description: Score an iOS App Store listing with Fledly. Audit ASO and discoverability, then prioritize fixes to the title, subtitle, keywords, screenshots and ratings.
 ---
 
 # ASO audit with Fledly

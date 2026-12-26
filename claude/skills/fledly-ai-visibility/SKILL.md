@@ -1,6 +1,6 @@
 ---
 name: fledly-ai-visibility
-description: Check whether ChatGPT and Claude recommend an iOS developer's own app with Fledly's MCP tools - mention rate, position among the apps named, share of voice against competitors, the answers and their sources, and the weekly trend - then plan what to change. Use when the user asks whether AI assistants recommend their app, how to show up in ChatGPT answers, AI search visibility or generative engine optimization (GEO) for their app.
+description: Check whether ChatGPT and Claude recommend an iOS app. Use Fledly for AI visibility (GEO), mentions, share of voice, competitors, citations and trends.
 ---
 
 # AI visibility with Fledly

@@ -1,6 +1,6 @@
 ---
 name: fledly-keyword-research
-description: App Store keyword research for an iOS app with Fledly's MCP tools - which searches to target, how crowded each one is, where the app ranks now, and which ones to start tracking. Use when the user asks what keywords or searches to target, how to rank for a term, which searches competitors rank for, or wants a shortlist of App Store search terms for a new or live app.
+description: Research App Store keywords with Fledly for a new or live iOS app. Compare rankings and competition, find competitor searches and shortlist terms to target or track.
 ---
 
 # App Store keyword research with Fledly
