@@ -1,6 +1,6 @@
 {
   "name": "fledly",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Compare iPhone app ideas, research App Store keywords and competitors, investigate download drops and choose a localization or growth test with Fledly.",
   "mcpServers": {
     "fledly": {

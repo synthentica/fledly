@@ -70,7 +70,7 @@ The user and their week:
 - A missing profile does not block research. Only use `save_my_profile` on request with the details the user gave.
 - "What happened this week?" or a Monday check-in → `get_weekly_brief`: searches that moved, competitors' changes, the top tip per app, and new young earners and ideas in the user's categories.
 
-`track_*`, `untrack_*`, `save_idea`, `save_my_profile` and `mark_tip_done` change the account. Running a buyer panel also spends a credit.
+`track_*`, `untrack_*`, `save_idea`, `save_my_profile`, `mark_keyword` and `mark_tip_done` change the account. Running a buyer panel also spends a credit.
 
 ## Focused skills
 
