@@ -9,10 +9,10 @@ Sets up competitor tracking for one of the user's apps and reads it back as a sh
 
 ## Steps
 
-1. **The user's app.** Call `get_my_apps`. Competitor tracking works only for tracked apps; if the app is missing, offer `track_app` (ask first).
-2. **Who to watch.** If the user names competitors, resolve each with `get_app` (name, id or link). If not, call `get_competitor_report` once and read `suggested_competitors`: apps that are often in the user's top 10. Good competitors share the user's searches, not just the category.
+1. **The user's app.** Call `get_my_apps` with `app_id` when known. Competitor tracking works only for tracked apps; if the app is missing, offer `track_app` (ask first).
+2. **Who to watch.** If the user names competitors, resolve each with `get_app` (name, id or link). If not, use the report from step 4 with the requested store and time window to read `suggested_competitors`: apps that are often in the user's top 10. Good competitors share the user's searches, not just the category.
 3. **Add them.** With the user's OK, `track_competitor` with `app_id` (the user's app) and `competitor_id`. `get_account` shows how many competitors the plan allows. `untrack_competitor` removes one; its history stays.
-4. **Read the report.** Call `get_competitor_report` with `app_id`, `country` and `days` (7 for a weekly look, up to 90). Use:
+4. **Read the report.** Use one `get_competitor_report` result per app, country and time window in this review. Pass `app_id`, `country` and `days` (7 for a weekly look, up to 90). Reuse step 2’s result if it still matches. Fetch again after a tracking change or on a refresh request. Use:
    - `competitors[].changes`: name, subtitle, icon, screenshots, price, version and description changes by day.
    - `competitors[].ratings_gained`: momentum.
    - `searches`: positions on the user's tracked searches; `gap: true` means a competitor is in the top 10 and the user is not.
