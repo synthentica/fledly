@@ -11,8 +11,8 @@ One short weekly check-in that ends in a to-do list. Needs Fledly's MCP server (
 
 1. **The brief.** Call `get_weekly_brief` (optionally `country` and `max_apps`). It returns the saved profile, tracked searches that moved most in 7 days (top-10 entries and exits first), per app the competitors' listing changes, top-10 newcomers and the top open tip, and young earners and ideas in the user's categories. Sections in `unavailable` had no data or failed; mention them in one line.
 2. **No profile?** Summarize available data immediately. Mention any missing coverage. Only save profile details on explicit request.
-3. **Dig where it moved.** For a search that dropped out of the top 10, `get_my_apps` with `app_id` and `include_history: true` shows the daily positions; `get_competitor_report` shows who took the spot and whether they changed their listing that week.
-4. **Last week's work.** `get_app_tips` per app lists open tips and, in `done`, tips the user marked earlier with whether ranks moved (average position 7 days before vs 3-14 days after).
+3. **Dig where it moved.** Use the brief first. For top 10 exits that need more detail, group terms by app and store. Fetch each missing report once per matching scope, even when several terms moved. Use `get_my_apps` with `app_id` and `include_history: true` for daily positions across stores. Use `get_competitor_report` with the app, country and `days: 7` for missing competitor detail.
+4. **Last week's work.** For a quick summary, use the brief’s top tips. For a review of completed work or missing tip text, `get_app_tips` per relevant app and store lists open tips and, in `done`, tips the user marked earlier with whether ranks moved (average position 7 days before vs 3-14 days after).
 5. **Pick and close.** Ask the user which one or two tips they will do this week. Only if they ask to record a shipped change, call `mark_tip_done` with `app_id`, `tip_id` and `country`.
 
 ## Output

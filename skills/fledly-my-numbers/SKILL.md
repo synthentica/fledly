@@ -9,14 +9,17 @@ The user's real numbers, not estimates: daily first-time downloads, redownloads,
 
 ## Steps
 
-1. **Which app.** `get_my_apps` lists the tracked apps. Use the App Store id or name the user means.
+For a Monday check-in, use `your_numbers` from `get_weekly_brief` if it already covers the app, periods and metrics requested. Skip the other reads in that case. For a numbers-only question, use step 2 alone once the app is clear.
+
+1. **Which app.** Pass the user's App Store ID or link directly to `get_my_numbers`. Use `get_my_apps` only to resolve an unclear target.
 2. **The numbers.** `get_my_numbers` with `app` and `days` (28 by default, up to 365). It returns `last_7_days` and `last_28_days` against the period before, `daily`, `top_storefronts_28_days`, `revenuecat.latest` and `markers` (days the listing changed or a tip was marked done).
    - `locked: true`: the plan has no access. Say it is on Pro and Studio, once, with https://fledly.app/pricing.
    - Nothing connected: tell the user where to connect (Settings, Connections on fledly.app) and that Fledly then loads the last 90 days.
-3. **Cause and effect.** For each marker, compare the 7 days before with the 7 days after. `get_app_tips` gives the same comparison per change in `did_it_help` (downloads next to the rank moves), and `get_competitor_report` shows whether a competitor changed its listing in the same days.
-4. **Weekly view.** `get_weekly_brief` includes `your_numbers` (last 7 days vs the 7 before) for a Monday check-in.
+3. **Cause and effect.** For a change review, compare the 7 days before and after each marker. Reuse one matching report per app, store and time window across markers. `get_app_tips` gives the same comparison per change in `did_it_help` (downloads next to the rank moves), and `get_competitor_report` shows whether a competitor changed its listing in the same days.
 
 ## Output
+
+Include only the requested sections.
 
 ```
 <App>, through <day> (Apple's report)

@@ -11,10 +11,10 @@ Builds the first App Store listing and a launch checklist from market data. Need
 
 1. **Profile and app.** Use the app details already given. Ask only for a missing detail essential to the launch plan. Only save profile details on explicit request.
 2. **Get the app's Apple ID.** Once the app record exists in App Store Connect, its Apple ID (App Information > Apple ID, a 10-digit number) works before release. With the user's OK, `track_app` with that id and the launch stores (main store first).
-3. **Candidate searches.** Pick 2-4 competitors (`get_app` by name, or from `find_young_earners` with the app's `genre`). Run `suggest_keywords` on each competitor's id and merge the phrases that fit the user's app.
-4. **Track them.** `track_keywords` with the 10-25 best candidates. They are collected in the next daily run.
+3. **Candidate searches.** Pick 2-4 competitors (`get_app` by name, or from `find_young_earners` with the app's `genre`). Run `suggest_keywords` once per distinct competitor ID and store, then merge the phrases that fit the user's app.
+4. **Track them.** With permission, call `track_keywords` with the 10-25 best candidates together per store. They are collected in the next daily run.
 5. **Draft the listing.** Call `get_app_tips` with the `app_id`, `country` and the planned name as `app_name`. For an app Apple does not list yet it returns `prelaunch_searches` ranked by how winnable their top 10 is, plus a drafted name, subtitle and keyword field. Verify the final texts with `check_metadata` (use the `fledly-metadata-rewrite` skill for edits).
-6. **Price check.** `get_app` on the main competitors and `get_app_idea` (if the idea is scored) show what the niche charges. See the `fledly-subscription-pricing` skill for a fuller pricing pass.
+6. **Price check.** Reuse price data from step 3 for the same competitor, store and billing period. Use `get_app` for missing details and `get_app_idea` for a scored idea. See the `fledly-subscription-pricing` skill for a fuller pricing pass.
 7. **Watch the competition.** With the user's OK, `track_competitor` for the 2-4 competitors so launch week shows what they change.
 
 ## Output
