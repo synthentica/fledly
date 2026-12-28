@@ -15,7 +15,7 @@ Sign in with your Fledly account the first time a tool runs. A free account work
 | Claude Code | `claude mcp add --transport http fledly https://fledly.app/mcp`, or the plugin: `/plugin marketplace add synthentica/fledly`, then `/plugin install fledly@fledly` |
 | Cursor | Install Fledly from the Cursor Marketplace, or add the server to `~/.cursor/mcp.json` (below) |
 | Gemini CLI | `gemini extensions install https://github.com/synthentica/fledly`, then run `/mcp auth fledly` in Gemini CLI to sign in |
-| Hermes Agent | `hermes plugins install synthentica/fledly --no-enable`, then `hermes plugins enable fledly` |
+| Hermes Agent | [Check your Hermes version and choose a connection](#hermes-agent) |
 | OpenCode | `opencode plugin opencode-fledly` |
 | Any agent with skills (Cursor, Codex, Claude Code and others) | `npx skills add synthentica/fledly` (the skills only; add the MCP server too) |
 | ChatGPT and other MCP clients | Add a remote MCP server or connector with `https://fledly.app/mcp` |
@@ -36,7 +36,15 @@ Open Cursor Settings > MCP and sign in to Fledly when Cursor asks.
 
 ### Hermes Agent
 
-You need Hermes Agent 0.21.6 or newer and Node.js 20 or newer with `npx` on your `PATH`.
+Use **Hermes Agent 1.0.0 or newer** for both setup options. Check with `hermes --version` before installing directly from GitHub. Choose one connection per profile.
+
+Both options set `trust: untrusted`. Hermes asks for approval before account changes and buyer panel runs, subject to your saved permissions. It may also ask before reads. Choose one-time approval if you want to review each request.
+
+**Before you share a draft.** The `check_metadata` tool sends the fields you supply to `https://fledly.app/mcp`. These can include unpublished titles, subtitles, private App Store keywords and the locale, even when the assistant reads them from local Fastlane files. The `build_keyword_field` tool can also send the app name and proposed keywords. If the draft must stay local, skip these tools and ask for a local review.
+
+#### Plugin with 19 skills
+
+Use Node.js 20 or newer with `npx` on your `PATH`.
 
 ```bash
 hermes plugins install synthentica/fledly --no-enable
@@ -52,7 +60,19 @@ The Hermes package is `plugin.json`, `mcp.json` and the skills in `skills/`. It 
 - `track_app`, `track_keywords`, `untrack_keyword`, `track_competitor`, `untrack_competitor`, `save_idea`, `save_my_profile`, `mark_keyword` and `mark_tip_done` change tracking, saved ideas, profile details, keyword notes or tip status. Ask before changing account data. `test_idea_with_buyers` runs a simulated panel and consumes one monthly panel credit. Run it only on explicit request.
 - The package sends no telemetry.
 
-For a manual connection, run `hermes mcp add fledly --url https://fledly.app/mcp --auth oauth`. Choose either this connection or the plugin to avoid duplicate tools.
+#### Manual OAuth connection
+
+For a direct connection without the plugin, merge this entry into your active Hermes profile’s `config.yaml` (by default `~/.hermes/config.yaml`). If you already have an `mcp_servers` section, add or update just the `fledly` entry under it. A manual entry takes precedence over the plugin, so keep `trust: untrusted` even if you previously connected with the CLI.
+
+```yaml
+mcp_servers:
+  fledly:
+    url: https://fledly.app/mcp
+    auth: oauth
+    trust: untrusted
+```
+
+Start a new session and follow the Hermes OAuth sign-in prompt.
 
 ### OpenCode
 
